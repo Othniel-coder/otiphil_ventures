@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 92" role="img" aria-labelledby="title">
+  <title id="title">OT Otiphil Venture</title>
+  <text x="2" y="69" fill="#F2A03D" font-family="Arial, sans-serif" font-size="67" font-weight="900" letter-spacing="-8">O</text>
+  <text x="45" y="69" fill="#F6F3EE" font-family="Arial, sans-serif" font-size="67" font-weight="900" letter-spacing="-8">T</text>
+  <path d="M8 79c28 8 68 4 99-14" fill="none" stroke="#D7263D" stroke-linecap="round" stroke-width="4"/>
+  <path d="M128 13v66" stroke="#F2A03D" stroke-width="2"/>
+  <text x="148" y="48" fill="#F6F3EE" font-family="Arial, sans-serif" font-size="27" font-weight="900" letter-spacing="1.5">OTIPHIL</text>
+  <path d="M149 59h139" stroke="#D7263D" stroke-width="2"/>
+  <text x="150" y="77" fill="#F2A03D" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="5">VENTURE</text>
+</svg>
